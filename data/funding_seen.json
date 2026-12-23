@@ -2,9 +2,9 @@
   "sites": {},
   "tia": {
     "calls": {
-      "https://www.tia.org.za/funding-solutions/": {
+      "https://www.tia.org.za/close-2026/": {
         "title": "How to apply for funding",
-        "url": "https://www.tia.org.za/funding-solutions/"
+        "url": "https://www.tia.org.za/close-2026/"
       },
       "https://www.tia.org.za/who-we-are/": {
         "title": "Who we are",
@@ -495,7 +495,7 @@
         "url": "https://www.tia.org.za/category/tenders/"
       }
     },
-    "page_hash": "b26a6bbd737e57f704469d9a17a126dada606d52e88528a77d43381c59e96421"
+    "page_hash": "de42a0efe2b95ceaa1ce4dc6b8754bdc60af49dbc33cf28a5dbb56bc63f29f77"
   },
   "multichoice": {
     "content_hash": "e97c96d52a4f4b20aea49ebf34877565d0936816f00ed75fcde57f9781654ad6",
